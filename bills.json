@@ -1,0 +1,33 @@
+{
+    "first_half": {
+        "bills": [
+            {
+                "cost": 1315,
+                "name": "Rent" 
+            },
+            {
+                "cost": 11,
+                "name": "Apple Music"
+            },
+            {
+                "cost": 150,
+                "name": "Groceries"
+            },
+            {
+                "cost": 60,
+                "name": "Fuel"
+            },
+            {
+                "cost": 40,
+                "name": "Gas Utility"
+            },
+            {
+                "cost": 30.15,
+                "name": "Internet"
+            }
+        ]
+    },
+    "second_half": {
+        "bills": []
+    }
+}
